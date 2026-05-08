@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjective Clauses Practice - IELTS Writing (Level 2.5-3.5)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            margin-bottom: 20px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2980b9;
+            border-left: 5px solid #2980b9;
+            padding-left: 10px;
+            margin-top: 0;
+        }
+        .theory-box {
+            background-color: #e8f4fd;
+            border: 1px solid #b3d7f2;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .theory-item {
+            margin-bottom: 10px;
+        }
+        .keyword {
+            font-weight: bold;
+            color: #e67e22;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #fafafa;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        .input-text {
+            border: 1px solid #ccc;
+            padding: 8px;
+            border-radius: 4px;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 10px 0;
+            font-size: 1em;
+        }
+        select {
+            padding: 5px;
+            font-size: 1em;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        .check-btn {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .check-btn:hover {
+            background-color: #219653;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            background: #3498db;
+            color: white;
+            border-radius: 12px;
+            font-size: 0.85em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        .feedback-msg {
+            margin-left: 10px;
+            font-weight: bold;
+        }
+        .correct { color: #27ae60; }
+        .incorrect { color: #e74c3c; }
+        .suggested-answer {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e8f8f5;
+            border-left: 4px solid #1abc9c;
+            border-radius: 0 4px 4px 0;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>IELTS WRITING: COMPLEX SENTENCES</h1>
+        <p>Topic: Adjective Clauses (Level 2.5 - 3.5)</p>
+    </header>
+
+    <div class="section">
+        <h2>1. Quick Review</h2>
+        <div class="theory-box">
+            <div class="theory-item">🔹 <span class="keyword">WHO:</span> Used for <b>PEOPLE</b>. <br><i>(Example: The man <b>who</b> is standing there...)</i></div>
+            <div class="theory-item">🔹 <span class="keyword">WHICH:</span> Used for <b>THINGS / ANIMALS</b>. <br><i>(Example: The book <b>which</b> I read...)</i></div>
+            <div class="theory-item">🔹 <span class="keyword">THAT:</span> Can be used for <b>BOTH</b> (People and Things).</div>
+            <p style="margin-top: 15px; color: #c0392b;">⚠️ <b>Important Rule:</b> The relative pronoun (who/which/that) must stand <b>IMMEDIATELY AFTER</b> the noun it modifies.</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <span class="badge">Exercise 1</span>
+        <h2>Choose 'Who' or 'Which'</h2>
+        <p><i>(Hint: Look at the noun immediately before the dropdown to see if it is a person or a thing)</i></p>
+        
+        <div class="question">
+            1. I have a sister 
+            <select id="q1-1">
+                <option value="">--select--</option>
+                <option value="who">who</option>
+                <option value="which">which</option>
+            </select> 
+            works as a nurse.
+            <button class="check-btn" onclick="checkDropdown('q1-1', 'who', 'fb1-1')">Check</button>
+            <span id="fb1-1" class="feedback-msg"></span>
+        </div>
+
+        <div class="question">
+            2. I bought a new phone 
+            <select id="q1-2">
+                <option value="">--select--</option>
+                <option value="who">who</option>
+                <option value="which">which</option>
+            </select> 
+            has a great camera.
+            <button class="check-btn" onclick="checkDropdown('q1-2', 'which', 'fb1-2')">Check</button>
+            <span id="fb1-2" class="feedback-msg"></span>
+        </div>
+
+        <div class="question">
+            3. Many students 
+            <select id="q1-3">
+                <option value="">--select--</option>
+                <option value="who">who</option>
+                <option value="which">which</option>
+            </select> 
+            study hard get high marks.
+            <button class="check-btn" onclick="checkDropdown('q1-3', 'who', 'fb1-3')">Check</button>
+            <span id="fb1-3" class="feedback-msg"></span>
+        </div>
+
+        <div class="question">
+            4. Computers are tools 
+            <select id="q1-4">
+                <option value="">--select--</option>
+                <option value="who">who</option>
+                <option value="which">which</option>
+            </select> 
+            help us learn faster.
+            <button class="check-btn" onclick="checkDropdown('q1-4', 'which', 'fb1-4')">Check</button>
+            <span id="fb1-4" class="feedback-msg"></span>
+        </div>
+
+        <div class="question">
+            5. The city 
+            <select id="q1-5">
+                <option value="">--select--</option>
+                <option value="who">who</option>
+                <option value="which">which</option>
+            </select> 
+            I live in is very beautiful.
+            <button class="check-btn" onclick="checkDropdown('q1-5', 'which', 'fb1-5')">Check</button>
+            <span id="fb1-5" class="feedback-msg"></span>
+        </div>
+    </div>
+
+    <div class="section">
+        <span class="badge">Exercise 2</span>
+        <h2>Combine Sentences</h2>
+        <p><i>Combine the 2 simple sentences into 1 complex sentence using <b>Who</b> or <b>Which</b>.</i></p>
+        <p><i>(Example: I like the car. The car is red. ➔ I like the car <b>which</b> is red.)</i></p>
+
+        <div class="question">
+            1. Fast food is popular. Fast food contains a lot of fat.<br>
+            <input type="text" class="input-text" placeholder="Type your answer here...">
+            <button class="check-btn" onclick="toggleAnswer('ans2-1')">Check Answer</button>
+            <div id="ans2-1" class="suggested-answer">
+                <b>Suggested Answer:</b> Fast food <u>which contains a lot of fat</u> is popular.<br>
+                <i>(or: Fast food is popular <u>which contains a lot of fat</u>.)</i>
+            </div>
+        </div>
+
+        <div class="question">
+            2. Students need a mentor. A mentor can guide them.<br>
+            <input type="text" class="input-text" placeholder="Type your answer here...">
+            <button class="check-btn" onclick="toggleAnswer('ans2-2')">Check Answer</button>
+            <div id="ans2-2" class="suggested-answer">
+                <b>Suggested Answer:</b> Students need a mentor <u>who can guide them</u>.
+            </div>
+        </div>
+
+        <div class="question">
+            3. The internet is a great invention. It connects people around the world.<br>
+            <input type="text" class="input-text" placeholder="Type your answer here...">
+            <button class="check-btn" onclick="toggleAnswer('ans2-3')">Check Answer</button>
+            <div id="ans2-3" class="suggested-answer">
+                <b>Suggested Answer:</b> The internet is a great invention <u>which connects people around the world</u>.
+            </div>
+        </div>
+
+        <div class="question">
+            4. Governments should help poor people. Poor people don't have enough food.<br>
+            <input type="text" class="input-text" placeholder="Type your answer here...">
+            <button class="check-btn" onclick="toggleAnswer('ans2-4')">Check Answer</button>
+            <div id="ans2-4" class="suggested-answer">
+                <b>Suggested Answer:</b> Governments should help poor people <u>who don't have enough food</u>.
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <span class="badge">Exercise 3</span>
+        <h2>Upgrading Sentences (Writing Task 2)</h2>
+        <p><i>Upgrade these basic "Band 3.0" sentences into "Band 5.0" sentences by using an Adjective Clause.</i></p>
+
+        <div class="question">
+            <b>Example:</b> I like teachers. They are patient.<br>
+            ➔ <i>I like teachers <b>who</b> are patient.</i>
+        </div>
+
+        <div class="question">
+            1. Tourism brings money to countries. Countries have beautiful places.<br>
+            <input type="text" class="input-text" placeholder="Type your upgraded sentence...">
+            <button class="check-btn" onclick="toggleAnswer('ans3-1')">Check Answer</button>
+            <div id="ans3-1" class="suggested-answer">
+                <b>Suggested Answer:</b> Tourism brings money to countries <u>which have beautiful places</u>.
+            </div>
+        </div>
+
+        <div class="question">
+            2. Many young people prefer living in cities. Cities have more job opportunities.<br>
+            <input type="text" class="input-text" placeholder="Type your upgraded sentence...">
+            <button class="check-btn" onclick="toggleAnswer('ans3-2')">Check Answer</button>
+            <div id="ans3-2" class="suggested-answer">
+                <b>Suggested Answer:</b> Many young people prefer living in cities <u>which have more job opportunities</u>.
+            </div>
+        </div>
+
+        <div class="question">
+            3. Some parents do not allow children to use smartphones. Smartphones can be addictive.<br>
+            <input type="text" class="input-text" placeholder="Type your upgraded sentence...">
+            <button class="check-btn" onclick="toggleAnswer('ans3-3')">Check Answer</button>
+            <div id="ans3-3" class="suggested-answer">
+                <b>Suggested Answer:</b> Some parents do not allow children to use smartphones <u>which can be addictive</u>.
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; color: #95a5a6; font-size: 0.9em; margin-top: 40px;">
+        &copy; 2024 - IELTS Writing Grammar Foundation Practice
+    </footer>
+
+    <script>
+        // Function to check multiple-choice dropdowns in Exercise 1
+        function checkDropdown(selectId, correctAnswer, feedbackId) {
+            const userChoice = document.getElementById(selectId).value;
+            const feedbackElement = document.getElementById(feedbackId);
+            
+            if (userChoice === "") {
+                feedbackElement.innerHTML = "Please select an answer.";
+                feedbackElement.className = "feedback-msg incorrect";
+            } else if (userChoice === correctAnswer) {
+                feedbackElement.innerHTML = "✅ Correct!";
+                feedbackElement.className = "feedback-msg correct";
+            } else {
+                feedbackElement.innerHTML = "❌ Incorrect. Try again!";
+                feedbackElement.className = "feedback-msg incorrect";
+            }
+        }
+
+        // Function to toggle the suggested answers in Exercise 2 and 3
+        function toggleAnswer(answerId) {
+            const answerBox = document.getElementById(answerId);
+            if (answerBox.style.display === "none" || answerBox.style.display === "") {
+                answerBox.style.display = "block";
+            } else {
+                answerBox.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
